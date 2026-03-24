@@ -125,6 +125,8 @@
 #     print(number)
 #     number += 1
 
+# basic exmaple of loop 
+
 # n = 1
 # while n < 11:
 #     print(n)
