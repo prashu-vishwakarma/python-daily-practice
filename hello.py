@@ -32,4 +32,22 @@
 # print("a:", a)
 # print("b:", b)
 
-type('prashu')
+# type('prashu')
+
+# age = 23
+# old = True
+# a = None
+
+# print(type(old))
+# print(type(a))
+
+# taking input form user
+
+# name = input("name :")
+# print(name)
+
+# age = int(input("age :"))
+# print(age)
+
+# price = float(input("price :"))
+# print(type(price))
